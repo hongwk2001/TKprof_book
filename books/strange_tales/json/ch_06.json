@@ -1,0 +1,72 @@
+[
+ {
+  "id": 1,
+  "tag": "C06_h",
+  "en": "The Faithful Dog",
+  "ko": "충직한 개",
+  "is_header": true
+ },
+ {
+  "id": 2,
+  "tag": "C06_1",
+  "en": "A man from Lu-ngan had a father who had been thrown into prison and was near death. He gathered one hundred ounces of silver and set out for the city to arrange his father's release.",
+  "ko": "루안 땅에 사는 한 남자의 아버지가 감옥에 갇혀 거의 죽을 지경이었다. 남자는 은 백 냥을 간신히 모아, 아버지를 풀어 줄 방법을 찾으러 성으로 떠났다.",
+  "is_header": false
+ },
+ {
+  "id": 3,
+  "tag": "C06_2",
+  "en": "He rode a mule. A black dog from his family followed him. He tried to make it stay at home, but the dog kept following.",
+  "ko": "그는 노새를 타고 길을 떠났다. 집에서 기르던 검은 개 한 마리가 뒤따라왔다. 그는 개를 집에 두려고 애썼지만, 개는 계속 따라왔다.",
+  "is_header": false
+ },
+ {
+  "id": 4,
+  "tag": "C06_3",
+  "en": "After many miles, he stopped to rest. He threw a big stone at the dog, and it ran off. But when he set out again, the dog came back and held the mule's tail to stop it.",
+  "ko": "몇 리를 간 뒤 그는 쉬려고 멈추었다. 개에게 큰 돌을 던지자 개는 달아났다. 그러나 다시 길을 떠나자, 개가 돌아와 노새의 꼬리를 물고 가지 못하게 막았다.",
+  "is_header": false
+ },
+ {
+  "id": 5,
+  "tag": "C06_4",
+  "en": "He whipped the dog away. The dog ran barking in front of the mule, trying every way to make him stop. The man thought this was a bad sign. In a rage, he drove the dog out of sight.",
+  "ko": "그는 채찍으로 개를 쫓았다. 그러자 개는 노새 앞에서 크게 짖으며 어떻게든 그를 멈춰 세우려 했다. 남자는 그것을 불길한 징조로 여겨, 화를 내며 개를 멀리 쫓아 버렸다.",
+  "is_header": false
+ },
+ {
+  "id": 6,
+  "tag": "C06_5",
+  "en": "He reached the city at dusk. He found that about half his money was gone. He tossed and turned all night, distressed.",
+  "ko": "그는 해 질 녘에야 성에 닿았다. 그런데 돈의 절반쯤이 없어진 것을 알았다. 그는 밤새 괴로워하며 뒤척였다.",
+  "is_header": false
+ },
+ {
+  "id": 7,
+  "tag": "C06_6",
+  "en": "Then it suddenly struck him that the dog's strange behavior might have had a meaning. Early the next morning, he left the city as soon as the gates opened and went back along the road.",
+  "ko": "그때 문득 개의 이상한 행동에 무슨 뜻이 있었을지도 모른다는 생각이 들었다. 그는 다음 날 이른 아침 성문이 열리자마자 떠나, 길을 되짚어 갔다.",
+  "is_header": false
+ },
+ {
+  "id": 8,
+  "tag": "C06_7",
+  "en": "He did not expect to find his money, since many people had passed that way. But he reached the place where he had rested the day before. There lay his dog, dead on the ground. Its fur looked soaked, as if with sweat.",
+  "ko": "그 길은 지나간 사람이 많아서, 돈을 되찾을 것이라고는 기대하지 않았다. 그러나 전날 쉬었던 곳에 이르니 개가 땅에 죽어 누워 있었다. 털이 땀에 흠뻑 젖은 것처럼 보였다.",
+  "is_header": false
+ },
+ {
+  "id": 9,
+  "tag": "C06_8",
+  "en": "He lifted the body by one ear, and his lost silver fell out. Full of gratitude, he bought a coffin and buried the animal.",
+  "ko": "그가 개의 한쪽 귀를 잡고 몸을 들어 올리자, 잃어버린 은이 쏟아져 나왔다. 그는 고마움에 가득 차서 관을 사 와 개를 묻어 주었다.",
+  "is_header": false
+ },
+ {
+  "id": 10,
+  "tag": "C06_9",
+  "en": "People now call the place the Grave of the Faithful Dog.",
+  "ko": "사람들은 지금도 그곳을 ‘충견의 무덤’이라고 부른다.",
+  "is_header": false
+ }
+]

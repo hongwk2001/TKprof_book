@@ -1,0 +1,485 @@
+[
+ {
+  "id": 1,
+  "tag": "C02_h",
+  "en": "Miss Lien-hsiang, The Fox-girl",
+  "ko": "연향 아가씨, 여우 아가씨",
+  "is_header": true
+ },
+ {
+  "id": 2,
+  "tag": "C02_1",
+  "en": "In the town of I-chou lived a young man named Sang. He had lost his parents when he was very young. He lived alone near the Saffron market and rarely went out, except to eat at a neighbour's house twice a day.",
+  "ko": "이주 땅에는 상 씨 성의 청년이 살았다. 그는 어려서 부모를 잃었다. 사프란 시장 근처에 혼자 살았고, 이웃집에서 하루 두 번 밥을 먹는 것 말고는 거의 밖에 나가지 않았다.",
+  "is_header": false
+ },
+ {
+  "id": 3,
+  "tag": "C02_2",
+  "en": "One day the neighbour joked that Sang must be afraid of fox spirits, since he lived so alone. Sang laughed. “What is there for a good man to fear from foxes? If they come as men, I have a sharp sword. If they come as women, I will open the door and invite them in.”",
+  "ko": "어느 날 이웃이 농담으로, 혼자 사는 상 씨는 여우 귀신이 무섭지 않느냐고 물었다. 상 씨는 웃으며 말했다. “착한 사람이 여우를 무서워할 이유가 무엇이오? 남자 모습으로 오면 날카로운 칼이 있고, 여자 모습으로 오면 문을 열고 들어오라고 하겠소.”",
+  "is_header": false
+ },
+ {
+  "id": 4,
+  "tag": "C02_3",
+  "en": "The neighbour went away and made a plan with a friend. They asked a young woman they knew to climb Sang's wall with a ladder and knock on his door.",
+  "ko": "이웃은 돌아가서 친구와 짜고, 잘 아는 젊은 여자에게 사다리를 놓고 상 씨의 담을 넘어 문을 두드리게 했다.",
+  "is_header": false
+ },
+ {
+  "id": 5,
+  "tag": "C02_4",
+  "en": "Sang peeked through the door and asked, “Who is there?” The woman answered, “A devil!” Sang was so frightened that his teeth chattered. The woman ran away.",
+  "ko": "상 씨가 문틈으로 내다보며 “누구요?” 하고 묻자, 여자가 “귀신이에요!” 하고 대답했다. 상 씨는 너무 무서워서 이가 딱딱 부딪혔다. 여자는 그대로 달아났다.",
+  "is_header": false
+ },
+ {
+  "id": 6,
+  "tag": "C02_5",
+  "en": "The next morning the neighbour came to visit. Sang told him what had happened and said he planned to go back to his home town. The neighbour clapped his hands and said, “Why didn't you invite her in?” Then Sang understood that he had been tricked.",
+  "ko": "다음 날 아침 이웃이 찾아오자, 상 씨는 어젯밤 일을 이야기하며 고향으로 돌아갈 생각이라고 말했다. 이웃은 손뼉을 치며 “왜 그 사람을 안으로 들이지 않았소?” 하고 말했다. 그제야 상 씨는 속았다는 것을 알았다.",
+  "is_header": false
+ },
+ {
+  "id": 7,
+  "tag": "C02_6",
+  "en": "About six months later, a young woman knocked at his door. Sang thought his friends were playing another trick, so he opened the door at once and invited her in. He was amazed. She was as beautiful as Helen of Troy.",
+  "ko": "대여섯 달이 지난 뒤, 어떤 젊은 여자가 문을 두드렸다. 상 씨는 친구들이 또 장난을 치는 줄 알고 바로 문을 열어 들어오라고 했다. 그런데 그 여자는 트로이의 헬레네에 견줄 만큼 아름다웠다.",
+  "is_header": false
+ },
+ {
+  "id": 8,
+  "tag": "C02_7",
+  "en": "She said her name was Lien-hsiang and that she lived nearby. She had long wanted to meet him. After that she came to visit him now and then, to chat.",
+  "ko": "그녀는 이름이 연향이며 가까이 산다고 말했다. 오래전부터 상 씨를 만나고 싶었다고 했다. 그 뒤로 그녀는 가끔 찾아와 이야기를 나누었다.",
+  "is_header": false
+ },
+ {
+  "id": 9,
+  "tag": "C02_8",
+  "en": "One evening, Sang was waiting for Lien-hsiang when another young woman walked in. Sang stood up to greet her, thinking she was Lien-hsiang, but she was someone else. She was about fifteen or sixteen. She wore full sleeves and her hair in the style of an unmarried girl.",
+  "ko": "어느 저녁, 상 씨가 연향을 기다리고 있는데 다른 젊은 여자가 들어왔다. 연향인 줄 알고 일어섰지만 다른 사람이었다. 열다섯이나 열여섯쯤 되어 보였다. 소매가 넓은 옷을 입고, 처녀들처럼 머리를 땋아 올렸다.",
+  "is_header": false
+ },
+ {
+  "id": 10,
+  "tag": "C02_9",
+  "en": "She looked stylish and refined, but she seemed unsure whether to stay. Sang was frightened and thought she might be a fox. But she said, “My name is Li, and I come from a good family. I hope to be your friend.”",
+  "ko": "그녀는 세련되고 품위 있어 보였지만, 들어와야 할지 돌아가야 할지 망설이는 듯했다. 상 씨는 겁이 나서 여우가 아닐까 생각했다. 그러나 여자는 말했다. “제 성은 이 씨이고, 좋은 집안의 딸입니다. 당신의 덕과 재주를 듣고 찾아왔어요. 친구가 되고 싶어요.”",
+  "is_header": false
+ },
+ {
+  "id": 11,
+  "tag": "C02_10",
+  "en": "Sang laughed and took her hand. It was as cold as ice. She said she had always been delicate and that it was very chilly outside. She also said she wanted to visit him often.",
+  "ko": "상 씨는 웃으며 그녀의 손을 잡았다. 얼음처럼 차가웠다. 그녀는 원래 몸이 약해서 바깥이 몹시 춥다고 말했다. 그러고는 자주 찾아와도 괜찮겠느냐고 물었다.",
+  "is_header": false
+ },
+ {
+  "id": 12,
+  "tag": "C02_11",
+  "en": "Sang said that only one other young lady came to see him, and not very often. “When she comes, I will leave,” the girl replied. “I will only visit when she is not here.”",
+  "ko": "상 씨는 찾아오는 사람은 연향 한 명뿐이고, 그것도 자주 오지는 않는다고 말했다. 그러자 이 씨 아가씨는 “그분이 오시면 제가 가겠어요. 그분이 없을 때만 들르겠어요.” 하고 대답했다.",
+  "is_header": false
+ },
+ {
+  "id": 13,
+  "tag": "C02_12",
+  "en": "She gave him a tiny embroidered slipper. She said she had worn it. If he shook it, she would know he wanted to see her. But he must never shake it in front of strangers.",
+  "ko": "그녀는 수놓은 작은 신발 한 짝을 주었다. 자기가 신던 것이라고 했다. 상 씨가 이 신발을 흔들면 자기는 그가 보고 싶어 한다는 것을 알게 된다고 했다. 다만 낯선 사람 앞에서는 절대 흔들지 말라고 당부했다.",
+  "is_header": false
+ },
+ {
+  "id": 14,
+  "tag": "C02_13",
+  "en": "The slipper was so small and pointed that it looked like an awl. Sang was pleased with it. The next evening, when no one else was there, he shook it. At once, the young lady walked in.",
+  "ko": "신발은 송곳처럼 작고 끝이 뾰족했다. 상 씨는 그것이 마음에 들었다. 다음 날 저녁, 아무도 없을 때 신발을 흔들었다. 그러자 곧바로 이 씨 아가씨가 들어왔다.",
+  "is_header": false
+ },
+ {
+  "id": 15,
+  "tag": "C02_14",
+  "en": "Each time he shook the slipper, she came. This seemed strange, and at last Sang asked her to explain. She only laughed and said it was just a coincidence.",
+  "ko": "상 씨가 신발을 흔들 때마다 그녀는 나타났다. 이상하게 여긴 상 씨가 그 까닭을 묻자, 그녀는 웃으면서 우연일 뿐이라고 말했다.",
+  "is_header": false
+ },
+ {
+  "id": 16,
+  "tag": "C02_15",
+  "en": "One evening, Lien-hsiang came and asked Sang why he looked so sad. Sang did not know why. Then she left, saying they would not meet again for about ten days.",
+  "ko": "어느 저녁, 연향이 찾아와 상 씨가 왜 그렇게 우울해 보이느냐고 걱정스럽게 물었다. 상 씨도 그 까닭을 알지 못했다. 그러더니 연향은 열흘 정도는 다시 만나지 못할 것이라고 말하고 떠났다.",
+  "is_header": false
+ },
+ {
+  "id": 17,
+  "tag": "C02_16",
+  "en": "During those ten days, Miss Li visited Sang every day. One time she asked where his other friend was. Sang told her. Then she laughed and asked, “How do I compare with Lien-hsiang?”",
+  "ko": "열흘 동안 이 씨 아가씨는 매일 상 씨를 찾아왔다. 어느 날 그녀는 다른 친구는 어디 있느냐고 물었다. 상 씨가 사정을 말하자, 그녀는 웃으며 “나와 연향을 견주면 어떠냐?” 하고 물었다.",
+  "is_header": false
+ },
+ {
+  "id": 18,
+  "tag": "C02_17",
+  "en": "“You are both perfect,” Sang replied, “but you are a little colder.” Miss Li did not like this. She said, “You call us both perfect, but then she must be a true goddess, and I am no match for her.”",
+  "ko": "상 씨는 “둘 다 완벽하지만, 당신이 조금 더 차갑구려.” 하고 대답했다. 이 씨 아가씨는 그 말이 마음에 들지 않았다. “둘 다 완벽하다고 하면서, 그러면 연향은 진짜 선녀라는 거예요? 나는 그 사람을 따라갈 수 없겠군요.” 하고 쏘아붙였다.",
+  "is_header": false
+ },
+ {
+  "id": 19,
+  "tag": "C02_18",
+  "en": "Annoyed, she counted the days. When she thought Lien-hsiang's ten days had passed, she decided to see her. She made Sang promise to keep it secret.",
+  "ko": "화가 난 이 씨 아가씨는 날짜를 세었다. 연향과 헤어진 열흘이 지났다고 생각하자, 그 사람을 몰래 보겠다고 마음먹었다. 그녀는 상 씨에게 이 일을 비밀로 해 달라고 약속을 받았다.",
+  "is_header": false
+ },
+ {
+  "id": 20,
+  "tag": "C02_19",
+  "en": "The next evening Lien-hsiang came. Soon she cried, “Oh, dear! You look much worse than ten days ago. Something bad has happened to you. Your pulse is very weak. You have the devil-disease.”",
+  "ko": "다음 날 저녁 연향이 왔다. 그녀는 놀라서 외쳤다. “아이고, 열흘 전보다 훨씬 나빠 보여요. 무슨 나쁜 일을 겪었군요. 맥박도 아주 약해요. 귀신병에 걸렸어요.”",
+  "is_header": false
+ },
+ {
+  "id": 21,
+  "tag": "C02_20",
+  "en": "The next evening, Miss Li said, “Lien-hsiang is beautiful, but she is a fox. When she left, I followed her to her hole on the hillside.” Sang thought this was jealousy and paid no attention.",
+  "ko": "다음 날 저녁 이 씨 아가씨가 말했다. “연향은 아름답지만 여우예요. 그 사람이 떠날 때 내가 따라가 보았더니, 언덕 기슭에 있는 굴로 들어갔어요.” 상 씨는 질투에서 나온 말이라고 생각하고 신경 쓰지 않았다.",
+  "is_header": false
+ },
+ {
+  "id": 22,
+  "tag": "C02_21",
+  "en": "But when Lien-hsiang came the next evening, Sang said, “I don't believe it, but someone told me you are a fox.” Lien-hsiang asked who had said so. At first, Sang said it was a joke. But she kept asking, and he finally told her everything.",
+  "ko": "그다음 날 저녁 연향이 오자, 상 씨가 말했다. “믿지는 않지만, 누가 그러는데 당신이 여우라고 하더군.” 연향이 누가 그런 말을 했느냐고 묻자, 상 씨는 처음에는 농담이었다고 얼버무렸다. 그러나 연향이 자꾸 묻자 결국 모든 이야기를 털어놓았다.",
+  "is_header": false
+ },
+ {
+  "id": 23,
+  "tag": "C02_22",
+  "en": "“I saw how much you had changed,” said Lien-hsiang. “She cannot be human to make you change so fast. Say nothing. Tomorrow I will watch her, just as she watched me.”",
+  "ko": "“당신이 얼마나 변했는지 나도 보았어요,” 하고 연향이 말했다. “사람이 아니고서야 당신을 그렇게 빨리 바꿀 수는 없어요. 아무 말도 하지 마세요. 내일은 그 사람이 나를 지켜본 것처럼 내가 그 사람을 지켜보겠어요.”",
+  "is_header": false
+ },
+ {
+  "id": 24,
+  "tag": "C02_23",
+  "en": "The next evening Miss Li came in, and they had barely spoken when a cough was heard outside the window. Miss Li ran away. Lien-hsiang came in and said, “You are lost! She is a devil. If you do not forbid her to come here, you will soon die.”",
+  "ko": "다음 날 저녁 이 씨 아가씨가 들어와 몇 마디 나누지도 않았을 때, 창밖에서 기침 소리가 들렸다. 이 씨 아가씨는 황급히 달아났다. 곧이어 연향이 들어와 말했다. “당신은 큰일 났어요! 그 사람은 귀신이에요. 지금 당장 오지 못하게 하지 않으면 머지않아 저승길에 들어서게 될 거예요.”",
+  "is_header": false
+ },
+ {
+  "id": 25,
+  "tag": "C02_24",
+  "en": "Sang thought she was simply jealous, so he said nothing. Lien-hsiang went on, “I cannot stand to see you hurt. Tomorrow I will bring medicine to drive the poison from your body. The illness has not taken hold yet. In ten days you will be well.”",
+  "ko": "상 씨는 연향이 질투하는 것이라고 생각해서 아무 말도 하지 않았다. 연향은 말을 이었다. “당신이 다치는 것을 가만히 볼 수 없어요. 내일 약을 가져와서 몸속의 독을 내보내겠어요. 병이 아직 깊지 않으니 열흘이면 나을 거예요.”",
+  "is_header": false
+ },
+ {
+  "id": 26,
+  "tag": "C02_25",
+  "en": "The next evening, she cut up herbs and made medicine for him. He felt much better. But he still did not believe he had the devil-disease. After some days he recovered, and Lien-hsiang left him, warning him never to see Miss Li again.",
+  "ko": "다음 날 저녁 연향은 칼로 약재를 썰어 약을 지어 주었다. 상 씨는 한결 나아진 것 같았다. 그래도 귀신병이라는 것은 믿지 않았다. 며칠 뒤 상 씨가 회복하자, 연향은 이 씨 아가씨와 다시는 어울리지 말라고 당부하고 떠났다.",
+  "is_header": false
+ },
+ {
+  "id": 27,
+  "tag": "C02_26",
+  "en": "Sang pretended to agree. Then he took out the slipper and shook it. Miss Li appeared, cross at being kept away for days. “She only looked after me while I was ill,” Sang said. “Please do not be angry.”",
+  "ko": "상 씨는 그 말을 따르는 척했다. 그러고는 신발을 꺼내 흔들었다. 이 씨 아가씨가 나타났는데, 며칠이나 발길이 끊긴 것을 못마땅해했다. “그 사람은 내가 아픈 동안 돌봐 주었을 뿐이오. 화내지 마시오.” 하고 상 씨가 말했다.",
+  "is_header": false
+ },
+ {
+  "id": 28,
+  "tag": "C02_27",
+  "en": "Miss Li calmed down a little. But then Sang told her that people said she was a devil. “It's that nasty fox,” she cried. “Putting these things in your head! If you do not break with her, I will never come here again.” Then she began to sob.",
+  "ko": "이 씨 아가씨는 조금 누그러졌다. 그러나 상 씨가 사람들이 그녀를 귀신이라고 한다고 말하자, 그녀는 소리쳤다. “그 얄미운 여우 짓이군요! 당신 머릿속에 이런 생각을 넣는 것이 그 여우예요. 그 사람과 인연을 끊지 않으면 다시는 여기 오지 않겠어요.” 그러고는 흐느껴 울었다.",
+  "is_header": false
+ },
+ {
+  "id": 29,
+  "tag": "C02_28",
+  "en": "The next evening, Lien-hsiang found that Miss Li had been there again. She was angry and told Sang that he would surely die. Sang laughed and asked why she was so jealous.",
+  "ko": "다음 날 저녁, 연향은 이 씨 아가씨가 또 다녀간 것을 알아챘다. 그녀는 화를 내며 상 씨가 틀림없이 죽게 될 거라고 했다. 상 씨는 웃으며 왜 그렇게 질투하느냐고 물었다.",
+  "is_header": false
+ },
+ {
+  "id": 30,
+  "tag": "C02_29",
+  "en": "“When you were nearly dying, I saved you,” she said. “If I had not been jealous, where would you be now? I can never clear my name, even with a hundred mouths, if something happens to you. We must part. A hundred days from now, I will see you lying in bed.”",
+  "ko": "“며칠 전 당신이 거의 죽어 가고 있을 때 내가 살려 냈어요. 내가 질투하지 않았다면 지금 당신이 어디 있겠어요? 만약 당신에게 무슨 일이 생기면, 백 개의 입이 있어도 내 결백을 밝히지 못할 거예요. 그러니 우리는 헤어져야 해요. 백 일 뒤에는 당신이 자리에 누워 있는 모습을 보게 되겠군요.”",
+  "is_header": false
+ },
+ {
+  "id": 31,
+  "tag": "C02_30",
+  "en": "Sang could not make her stay, and she went away. From that time on, Miss Li became a regular visitor.",
+  "ko": "상 씨가 아무리 붙잡아도 그녀는 떠나 버렸다. 그 뒤로 이 씨 아가씨는 상 씨의 집에 자주 드나들게 되었다.",
+  "is_header": false
+ },
+ {
+  "id": 32,
+  "tag": "C02_31",
+  "en": "Two months later, Sang began to feel very tired. He grew thin and could only eat thick gruel. He wanted to go home, but he could not bear to leave Miss Li. Soon he was too weak to stand.",
+  "ko": "두 달이 지나자 상 씨는 몸이 몹시 나른해지기 시작했다. 떨쳐 보려 했지만 점점 야위어 갔고, 묽은 죽만 겨우 먹을 수 있었다. 고향으로 돌아갈 생각도 했지만 이 씨 아가씨를 두고 떠날 수 없었다. 며칠 뒤에는 몸을 일으킬 힘조차 없었다.",
+  "is_header": false
+ },
+ {
+  "id": 33,
+  "tag": "C02_32",
+  "en": "His neighbour saw how ill he was. Every day he sent his servant with food and drink. For the first time, Sang began to suspect Miss Li. He said to her, “I am sorry I did not listen to Lien-hsiang before I got this bad.” He closed his eyes. When he opened them, Miss Li was gone.",
+  "ko": "이웃은 상 씨가 얼마나 아픈지 보고, 날마다 하인에게 먹을 것과 마실 것을 보내 주었다. 그제야 상 씨는 처음으로 이 씨 아가씨를 의심하기 시작했다. 그는 그녀에게 말했다. “이렇게 되기 전에 연향의 말을 듣지 않은 것이 후회되오.” 그는 한참 눈을 감고 있었다. 눈을 떠 보니 이 씨 아가씨는 이미 사라지고 없었다.",
+  "is_header": false
+ },
+ {
+  "id": 34,
+  "tag": "C02_33",
+  "en": "Sang lay thin and weak in his lonely room, longing for Lien-hsiang. Then someone moved the screen and walked in. It was Lien-hsiang. She smiled and asked, “Was I talking such nonsense?”",
+  "ko": "상 씨는 외롭고 쓸쓸한 방에 야위고 약한 몸으로 누워, 연향을 그리워했다. 그때 누군가 병풍을 젖히고 들어왔다. 연향이었다. 그녀는 웃으며 물었다. “내가 그렇게 말도 안 되는 소리를 했던가요?”",
+  "is_header": false
+ },
+ {
+  "id": 35,
+  "tag": "C02_34",
+  "en": "Sang struggled to speak. At last he admitted he had been wrong and begged her to save him. “When the illness is this far along,” she said, “there is very little to be done. I came only to say goodbye and to clear up your doubts about my jealousy.”",
+  "ko": "상 씨는 힘겹게 말을 꺼냈다. 결국 자기가 잘못했다고 인정하며 살려 달라고 빌었다. 연향이 말했다. “병이 이 정도로 깊어지면 할 수 있는 일이 거의 없어요. 나는 작별 인사를 하고, 당신이 나를 질투한다고 의심하는 것을 풀어 주려고 왔어요.”",
+  "is_header": false
+ },
+ {
+  "id": 36,
+  "tag": "C02_35",
+  "en": "Sang asked her to find something under his pillow and destroy it. It was the slipper. She examined it by the lamp, turning it over and over. Suddenly Miss Li walked in. When she saw Lien-hsiang, she turned to run away. But Lien-hsiang stood in the doorway and blocked her.",
+  "ko": "상 씨는 베개 밑에 있는 것을 찾아 없애 달라고 부탁했다. 바로 그 신발이었다. 연향은 등불 아래서 신발을 이리저리 뒤집어 보았다. 그때 이 씨 아가씨가 갑자기 들어왔다. 연향을 보자 그녀는 몸을 돌려 달아나려 했다. 그러나 연향이 문 앞을 막아섰다.",
+  "is_header": false
+ },
+ {
+  "id": 37,
+  "tag": "C02_36",
+  "en": "Sang scolded Miss Li, and she could not answer. Lien-hsiang said, “At last we meet. You blamed this gentleman's illness on me. What do you say now? How can a nice girl like you turn love into hate?”",
+  "ko": "상 씨가 이 씨 아가씨를 꾸짖었지만 그녀는 대답하지 못했다. 연향이 말했다. “드디어 만났군요. 당신은 이 사람의 병을 나 때문이라고 했지요. 이제 무슨 할 말이 있나요? 당신처럼 좋은 아가씨가 어떻게 사랑을 미움으로 바꿀 수 있나요?”",
+  "is_header": false
+ },
+ {
+  "id": 38,
+  "tag": "C02_37",
+  "en": "Miss Li fell to the ground, weeping, and begged for mercy. Lien-hsiang lifted her up and asked about her past. “I was the daughter of a minor official named Li. I died young, like a silkworm that dies in spring. I wished to be this gentleman's partner, but I never meant to cause his death.”",
+  "ko": "이 씨 아가씨는 바닥에 엎드려 눈물을 쏟으며 살려 달라고 빌었다. 연향이 그녀를 일으켜 세우고 지난날을 물었다. “저는 이 씨 성을 가진 말단 관리의 딸이었어요. 봄에 죽는 누에처럼 제 인생을 다 펼치지도 못하고 젊어서 죽었어요. 이 분의 짝이 되고 싶었지만, 이분을 죽일 생각은 결코 없었어요.”",
+  "is_header": false
+ },
+ {
+  "id": 39,
+  "tag": "C02_38",
+  "en": "Lien-hsiang asked, “I have heard that devils kill people so their victims will stay with them after death. Is that true?” Miss Li said, “No. Two devils are no company for each other. If it were so, I would have many friends in the world below.”",
+  "ko": "연향이 물었다. “귀신이 사람을 죽이는 것은 죽은 뒤에도 그 사람을 곁에 두려는 것이라고 들었어요. 정말 그런가요?” 이 씨 아가씨가 대답했다. “아니에요. 귀신끼리는 서로에게 즐거움이 되지 않아요. 그랬다면 저승에는 벗이 많았을 거예요.”",
+  "is_header": false
+ },
+ {
+  "id": 40,
+  "tag": "C02_39",
+  "en": "“Some foxes are harmless,” said Lien-hsiang. “Devils are not, because they are full of the dark force yin. But I am not one of those foxes that suck the breath out of people.”",
+  "ko": "“여우 중에도 해롭지 않은 것이 있어요,” 하고 연향이 말했다. “귀신은 음기가 가득해서 다르지요. 하지만 나는 사람의 숨을 빨아들이는 그런 여우가 아니에요.”",
+  "is_header": false
+ },
+ {
+  "id": 41,
+  "tag": "C02_40",
+  "en": "Sang now knew that the two women were a fox and a devil. But he had lived with them so long that he was not frightened. His breathing grew very faint, and at last he cried out in pain. Lien-hsiang turned and asked, “How shall we cure him?”",
+  "ko": "이제 상 씨는 두 여자가 여우와 귀신이라는 것을 알았다. 그러나 오래 함께 지내 온 터라 크게 놀라지 않았다. 그의 숨은 실처럼 가늘어졌고, 마침내 고통스럽게 소리를 질렀다. 연향이 돌아보며 물었다. “어떻게 하면 이 사람을 고칠 수 있을까요?”",
+  "is_header": false
+ },
+ {
+  "id": 42,
+  "tag": "C02_41",
+  "en": "Miss Li blushed and drew back. Lien-hsiang said, “If he gets well, I fear you will be very jealous.” Miss Li stood tall and replied, “If someone could undo the harm I have done to this gentleman, I would hide my head in the ground. How could I face the world?”",
+  "ko": "이 씨 아가씨는 얼굴을 붉히며 뒤로 물러섰다. 연향이 말했다. “이 사람이 나으면 당신은 몹시 질투하겠군요.” 이 씨 아가씨는 몸을 곧게 세우고 대답했다. “누가 이 분에게 끼친 잘못을 되돌릴 수 있다면, 저는 땅속에 머리를 파묻고 싶어요. 어떻게 세상을 똑바로 바라보겠어요?”",
+  "is_header": false
+ },
+ {
+  "id": 43,
+  "tag": "C02_42",
+  "en": "Lien-hsiang took out medicines from a bag. “I have waited for this day,” she said. “The medicine takes three months to make. Even when poison has nearly killed someone, it can bring him back, but only if the same hand that caused the harm gives it.”",
+  "ko": "연향은 주머니를 열어 약재를 꺼냈다. “이 날을 기다리고 있었어요,” 하고 그녀가 말했다. “이 사람과 헤어진 뒤 약초를 캐러 다녔어요. 이 약을 만드는 데는 석 달이 걸리거든요. 독에 중독되어 거의 죽을 지경이라도, 이 약이 그를 되살릴 수 있어요. 다만 해를 입힌 그 손으로 먹여야 해요.”",
+  "is_header": false
+ },
+ {
+  "id": 44,
+  "tag": "C02_43",
+  "en": "Miss Li did as she was told. She put the pills into Sang's mouth, one after another. They burned his insides like fire. Then life slowly came back, and Lien-hsiang cried, “He is cured!” Just then, Miss Li heard a rooster crow and disappeared.",
+  "ko": "이 씨 아가씨는 시키는 대로 했다. 알약을 하나씩 상 씨의 입에 넣었다. 약이 속을 불처럼 태웠다. 그러나 점차 기운이 돌아왔고, 연향이 외쳤다. “이제 나았어요!” 바로 그때 닭 우는 소리가 들리자 이 씨 아가씨는 사라져 버렸다.",
+  "is_header": false
+ },
+ {
+  "id": 45,
+  "tag": "C02_44",
+  "en": "Lien-hsiang stayed to care for Sang, who could not even feed himself. She bolted the outer door and told people that Sang had gone home, so that no visitors would come. She looked after him day and night.",
+  "ko": "연향은 남아서 스스로 밥도 먹지 못하는 상 씨를 돌보았다. 바깥문을 걸어 잠그고, 상 씨가 고향으로 돌아갔다고 말해서 손님이 찾아오지 못하게 했다. 밤낮으로 그를 보살폈다.",
+  "is_header": false
+ },
+ {
+  "id": 46,
+  "tag": "C02_45",
+  "en": "Every evening Miss Li came to help. She treated Lien-hsiang like an older sister, and Lien-hsiang treated her with great kindness. Three months later, Sang was as strong and healthy as ever.",
+  "ko": "날마다 저녁이면 이 씨 아가씨도 와서 도왔다. 그녀는 연향을 친언니처럼 따랐고, 연향도 그녀를 아주 다정하게 대했다. 석 달이 지나자 상 씨는 예전처럼 튼튼하고 건강해졌다.",
+  "is_header": false
+ },
+ {
+  "id": 47,
+  "tag": "C02_46",
+  "en": "Then Miss Li stopped visiting for several evenings. When she did come, she stayed only a moment and seemed very uneasy. One evening, Sang ran after her and carried her back in his arms. She weighed no more than a bundle of straw. She lay down and seemed to lose consciousness, and then she was gone.",
+  "ko": "그러다 이 씨 아가씨는 여러 날 저녁 발길을 끊었다. 어쩌다 와도 잠깐 머물다 갈 뿐, 몹시 불안해 보였다. 어느 저녁 상 씨가 그녀를 뒤쫓아 가서 두 팔로 안아 데려왔다. 그녀는 지푸라기 한 다발만큼도 무겁지 않았다. 그녀는 몸을 웅크리고 누워 정신을 잃은 듯하더니, 그대로 사라졌다.",
+  "is_header": false
+ },
+ {
+  "id": 48,
+  "tag": "C02_47",
+  "en": "For many days, they heard nothing of her. Sang missed her so much that he often took out the slipper and shook it. “I don't blame you for missing her,” said Lien-hsiang. “I miss her too.” Sang wept. “She always came when I shook the slipper. I never thought she was a devil.”",
+  "ko": "여러 날 동안 그녀의 소식이 없었다. 상 씨는 그리워서 자주 신발을 꺼내 흔들었다. 연향이 말했다. “그 사람이 그리운 것은 이상하지 않아요. 나도 그래요.” 상 씨가 눈물을 흘리며 말했다. “신발을 흔들면 늘 왔었지요. 그 사람이 귀신일 거라고는 한 번도 생각하지 못했어요.”",
+  "is_header": false
+ },
+ {
+  "id": 49,
+  "tag": "C02_48",
+  "en": "Now the story turns to Yen-êrh, about fifteen, of the wealthy Chang family. She had died suddenly, but she came back to life during the night and wanted to go out. Her family locked the door. She said, “I am a spirit. Mr. Sang was kind to me, and I left my slipper at his house.”",
+  "ko": "이제 이야기는 장 씨 부잣집의 열다섯 살쯤 된 연아라는 아가씨에게로 넘어간다. 그녀는 아무 까닭 없이 갑자기 죽었다가, 밤중에 다시 살아났다. 일어나서 밖으로 나가려 했다. 가족이 문을 잠그자 그녀가 말했다. “저는 말단 관리의 혼령인 딸이에요. 상 씨가 저에게 친절했고, 저는 그의 집에 신발 한 짝을 두고 왔어요.”",
+  "is_header": false
+ },
+ {
+  "id": 50,
+  "tag": "C02_49",
+  "en": "The family did not believe her, but they could not explain what she meant. Then Sang's neighbour climbed the wall and looked through a gap. He saw Sang chatting with a pretty girl. When he went in, the girl had vanished. Sang laughed and said, “I told you I would invite any lady in.”",
+  "ko": "가족은 그 말을 믿지 않았지만, 무슨 뜻인지도 설명할 수 없었다. 그러자 상 씨의 이웃이 담을 넘어 틈으로 들여다보았다. 상 씨가 예쁜 여자와 이야기를 나누고 있었다. 이웃이 들어가자 그 여자는 사라지고 없었다. 상 씨는 웃으며 말했다. “아가씨가 오면 안으로 들이겠다고 했잖소.”",
+  "is_header": false
+ },
+ {
+  "id": 51,
+  "tag": "C02_50",
+  "en": "Mrs. Chang heard that Sang had not gone away, and she was amazed. She sent an old servant to get back the slipper. Sang gave it to her at once. But when Yen-êrh tried it on, it was too small by a full inch.",
+  "ko": "장 씨 부인은 상 씨가 떠나지 않았다는 말을 듣고 더욱 놀랐다. 그녀는 늙은 하녀를 보내 신발을 되찾아 오게 했다. 상 씨는 바로 신발을 내주었다. 그러나 연아가 신어 보니 한 치나 작았다.",
+  "is_header": false
+ },
+ {
+  "id": 52,
+  "tag": "C02_51",
+  "en": "Alarmed, she looked into a mirror and realized that she had come back to life in someone else's body. She told her mother everything. At last her mother believed her. Yen-êrh wept, because her new face was much plainer than her old one.",
+  "ko": "놀란 연아는 거울을 들여다보았다. 그러고서야 다른 사람의 몸으로 되살아났다는 것을 깨달았다. 그녀는 어머니에게 모든 사정을 털어놓았다. 어머니도 마침내 믿었다. 그러나 연아는 새 얼굴이 전보다 훨씬 못하다며 울었다.",
+  "is_header": false
+ },
+ {
+  "id": 53,
+  "tag": "C02_52",
+  "en": "She would sit and cry over the slipper, and no one could comfort her. Then she covered herself with blankets and lay stiff, refusing all food for seven days. Her body swelled up, but she did not die. Then the swelling went down and she grew hungry again.",
+  "ko": "그녀는 신발을 붙잡고 앉아 울었고, 아무도 그녀를 달랠 수 없었다. 그러다 이불을 덮고 뻣뻣하게 누워서, 이레 동안 아무것도 먹지 않았다. 몸이 부풀어 올랐지만 죽지는 않았다. 그러다 부기가 빠지고 다시 배가 고파졌다.",
+  "is_header": false
+ },
+ {
+  "id": 54,
+  "tag": "C02_53",
+  "en": "Then she had a bad itch, and her skin peeled off completely. When she got up in the morning, her shoes had fallen off. The shoes she tried on now did not fit. She went back to her old pair, which fit exactly.",
+  "ko": "그다음 심한 가려움이 찾아왔고, 피부가 통째로 벗겨졌다. 아침에 일어나 보니 신발이 벗겨져 있었다. 이제 맞지 않게 된 신발을 다시 신어 보려다가, 그녀는 전에 신던 신발을 찾았다. 그것은 발에 꼭 맞았다.",
+  "is_header": false
+ },
+ {
+  "id": 55,
+  "tag": "C02_54",
+  "en": "Joyfully, she looked into the mirror again. Her face had changed back to what it had been before. She washed, dressed, and went to see her mother. Everyone who met her was amazed.",
+  "ko": "그녀는 기쁜 마음으로 다시 거울을 보았다. 얼굴도 예전 모습으로 돌아와 있었다. 그녀는 씻고 옷을 갈아입은 뒤 어머니를 만나러 갔다. 그녀를 만나는 사람마다 모두 놀랐다.",
+  "is_header": false
+ },
+ {
+  "id": 56,
+  "tag": "C02_55",
+  "en": "Lien-hsiang urged Sang to propose to Yen-êrh. But the Chang family was rich, and Sang was poor, so he was unsure of his chances. On Mrs. Chang's birthday, Sang went with the other guests to wish her well. When she learned he was there, she let Yen-êrh peek at him from behind a curtain.",
+  "ko": "연향은 상 씨에게 연아에게 청혼하라고 권했다. 그러나 장 씨 집안은 부유했고 상 씨는 가난해서, 그는 가망이 있을지 확신하지 못했다. 장 씨 부인의 생신날, 상 씨는 다른 손님들과 함께 축하하러 갔다. 부인은 그가 왔다는 말을 듣고 연아에게 휘장 뒤에서 그를 엿보게 했다.",
+  "is_header": false
+ },
+ {
+  "id": 57,
+  "tag": "C02_56",
+  "en": "Sang came in last. Yen-êrh rushed out, grabbed his sleeve, and said she would go home with him. Her mother scolded her, and she ran back inside, embarrassed. Sang had looked at her closely, and he began to weep. He threw himself at Mrs. Chang's feet. She lifted him up and said nothing unkind.",
+  "ko": "상 씨가 맨 마지막으로 들어왔다. 연아가 뛰쳐나와 그의 소매를 붙잡고, 같이 집에 가겠다고 했다. 어머니가 크게 꾸짖자 그녀는 부끄러워하며 안으로 뛰어들어 갔다. 상 씨는 그녀를 자세히 보고는 눈물을 흘렸다. 그는 장 씨 부인의 발밑에 엎드렸다. 부인은 그를 일으키며 아무 나쁜 말도 하지 않았다.",
+  "is_header": false
+ },
+ {
+  "id": 58,
+  "tag": "C02_57",
+  "en": "Sang's uncle acted as a go-between. A lucky day was chosen for the wedding. On that day, Sang went to fetch the bride. When he came back, his poor house had become grand. Fine carpets covered the floor, and thousands of colored lanterns hung in pretty patterns.",
+  "ko": "상 씨의 삼촌이 중매를 섰다. 혼례 날은 좋은 날로 정해졌다. 그날 상 씨는 신부를 데리러 갔다. 그가 돌아와 보니, 초라했던 집이 화려하게 바뀌어 있었다. 바닥에는 고운 양탄자가 깔렸고, 색색의 등불이 아름다운 무늬로 수없이 걸려 있었다.",
+  "is_header": false
+ },
+ {
+  "id": 59,
+  "tag": "C02_58",
+  "en": "Lien-hsiang helped the bride enter the house and removed her veil. She was still the same bright girl. During the wedding cup ceremony, Lien-hsiang asked her friend about her return to life. Yen-êrh explained what had happened.",
+  "ko": "연향은 신부가 집 안으로 들어오도록 도왔고, 신부의 면사포를 벗겨 주었다. 신부는 여전히 밝고 맑은 아가씨였다. 혼례의 술잔을 나눌 때 연향은 친구에게 되살아난 일을 물었다. 연아가 그간의 일을 이야기했다.",
+  "is_header": false
+ },
+ {
+  "id": 60,
+  "tag": "C02_59",
+  "en": "“After my grief, I saw myself as something unclean, and I would not return to my grave. I wandered, envying every living being. Then I came to the Chang house and saw a young girl lying on a bed. I took over her body, not knowing she would come back to life.”",
+  "ko": "“슬픔에 잠긴 뒤로 나는 스스로를 더러운 것처럼 여기게 되었어요. 무덤으로 돌아가지 않았지요. 떠돌다가 산 사람을 볼 때마다 부러웠어요. 낮에는 나무와 덤불 사이에 머물렀고, 밤에는 여기저기 떠돌았어요. 그러다 장 씨 집에 이르러 침대에 누워 있는 어린 아가씨를 보았어요. 그 아가씨가 다시 살아날 줄은 모르고 그 몸을 차지했지요.”",
+  "is_header": false
+ },
+ {
+  "id": 61,
+  "tag": "C02_60",
+  "en": "When Lien-hsiang heard this, she was deep in thought. A month or two later, she became very ill. She refused any medicine and grew worse and worse. Sang and his wife wept by her bed.",
+  "ko": "이 말을 듣고 연향은 한참 생각에 잠겼다. 한두 달 뒤 그녀는 몹시 앓아누웠다. 그녀는 어떤 약도 거부했고, 병은 점점 깊어 갔다. 상 씨와 그의 아내는 그녀의 침대 곁에서 울었다.",
+  "is_header": false
+ },
+ {
+  "id": 62,
+  "tag": "C02_61",
+  "en": "Suddenly she opened her eyes. “You wish to live, and I am willing to die,” she said. “If fate allows, we will meet again ten years from now.” Then her spirit left her, and only the body of a fox remained. Sang still insisted on burying her with all proper ceremony.",
+  "ko": "그러자 그녀가 갑자기 눈을 떴다. “당신은 살기를 바라고, 나는 죽기를 바라요. 운명이 허락한다면 십 년 뒤에 다시 만나요.” 그렇게 말하고 그녀의 혼은 떠나갔다. 남은 것은 여우의 몸뚱이뿐이었다. 그래도 상 씨는 모든 예법을 갖추어 그녀를 장사 지냈다.",
+  "is_header": false
+ },
+ {
+  "id": 63,
+  "tag": "C02_62",
+  "en": "Sang and his wife had no children. One day a servant said, “An old woman outside is selling a little girl.” The moment Sang's wife saw the girl, she cried, “She looks just like Lien-hsiang!” Sang looked again, and he too saw the resemblance.",
+  "ko": "상 씨 부부에게는 아이가 없었다. 어느 날 하인이 말했다. “밖에 어떤 할머니가 작은 여자아이를 팔려고 데려왔습니다.” 상 씨의 아내는 아이를 보자마자 외쳤다. “꼭 연향을 닮았어요!” 상 씨도 다시 보고는 정말 닮았다고 느꼈다.",
+  "is_header": false
+ },
+ {
+  "id": 64,
+  "tag": "C02_63",
+  "en": "The old woman said the girl was fourteen and only wanted her well cared for. Sang paid a good price. His wife led the girl into a private room and asked, smiling, “Do you know me?” The girl said no. Her name was Wei, and her father, a pickle merchant, had died three years before.",
+  "ko": "할머니는 아이가 열네 살이라고 말했다. 할머니는 그저 아이가 편히 자리 잡기를 바랐다. 상 씨는 넉넉히 값을 치렀다. 아내는 아이의 손을 잡고 조용한 방으로 데려갔다. 그러고는 웃으며 물었다. “나를 알겠니?” 아이는 모른다고 답했다. 이름은 위 씨였다. 아버지는 채소 절임을 파는 상인이었는데, 삼 년 전에 돌아가셨다고 했다.",
+  "is_header": false
+ },
+ {
+  "id": 65,
+  "tag": "C02_64",
+  "en": "Sang's wife calculated that Lien-hsiang had been dead for exactly ten years. She patted the girl's head and said, “Ah, my sister, you promised to visit us in ten years, and you did not break your word.” The girl seemed to wake from a dream, and she stared at Sang's wife.",
+  "ko": "상 씨의 아내는 연향이 죽은 지 정확히 십 년이 되었다는 것을 헤아렸다. 그녀는 아이의 머리를 쓰다듬으며 말했다. “아이고, 내 동생. 십 년 뒤에 다시 오겠다고 약속하더니, 그 약속을 지켰구나.” 아이는 꿈에서 깨어난 듯 놀라서 상 씨의 아내를 뚫어지게 바라보았다.",
+  "is_header": false
+ },
+ {
+  "id": 66,
+  "tag": "C02_65",
+  "en": "Sang laughed. “Like an old friend, back again like a swallow.” The girl wept. “Now I understand,” she said. “My mother said I could speak at birth. They thought it a bad sign and gave me dog's blood, to make me forget my past. Are you the Miss Li who was ashamed of being a devil?”",
+  "ko": "상 씨는 웃으며 말했다. “옛 친구가 제비처럼 돌아왔구려.” 아이는 울음을 터뜨렸다. “이제 알겠어요,” 하고 그녀가 말했다. “어머니가 그러셨어요. 제가 태어날 때부터 말을 할 수 있었다고요. 그것이 나쁜 징조라고 여겨서, 개의 피를 먹여 전생을 잊게 했다고 했어요. 이것은 꿈인가요? 귀신이라서 부끄러워하던 이 씨 아가씨가 바로 당신 아닌가요?”",
+  "is_header": false
+ },
+ {
+  "id": 67,
+  "tag": "C02_66",
+  "en": "They talked about their lives in the past, laughing and crying by turns. When it was time to visit the graves, Yen-êrh and her husband went to mourn at her grave, as they did each year. The girl came with them. The graves were in disorder, and the wooden coffins had warped.",
+  "ko": "그들은 지난 생의 일을 웃다가 울다가 번갈아 이야기했다. 성묘할 때가 되자, 연아와 남편은 해마다 하던 대로 그녀의 무덤을 찾아 제사를 올리러 갔다. 아이도 함께 갔다. 무덤은 어지럽게 흩어져 있었고, 나무 관은 뒤틀려 있었다.",
+  "is_header": false
+ },
+ {
+  "id": 68,
+  "tag": "C02_67",
+  "en": "“Lien-hsiang and I have been bound together in two lives,” said Yen-êrh to her husband. “Let us bury my bones here with hers.” Sang agreed. He opened Miss Li's tomb, took out her bones, and buried them with Lien-hsiang's. Hundreds of friends and relatives gathered in festive clothes.",
+  "ko": "“연향과 나는 두 생에 걸쳐 서로 묶여 있었어요,” 하고 연아가 남편에게 말했다. “우리를 떼어 놓지 마세요. 내 뼈도 여기 연향의 곁에 묻어 주세요.” 상 씨는 동의했다. 그는 이 씨 아가씨의 무덤을 열어 뼈를 꺼내, 연향의 뼈와 함께 묻었다. 이 이상한 이야기를 들은 친척과 친구 수백 명이 명절 옷을 차려입고 무덤 주위에 모였다.",
+  "is_header": false
+ },
+ {
+  "id": 69,
+  "tag": "C02_68",
+  "en": "The author learned this story while traveling through I-chou, where rain kept him at an inn. He read a biography of Mr. Sang, written by Sang's friend Wang Tzŭ-chang. It was lent to him by Mr. Liu Tzŭ-ching, a relative of Sang's. The version here is only an outline of that long account.",
+  "ko": "저자는 이주 지방을 여행하던 중 비 때문에 여관에 묵게 되었을 때 이 이야기를 들었다. 그곳에서 상 씨의 친구 왕자장이 쓴 상 씨의 전기를 읽었다. 상 씨의 친척인 유자청 씨가 빌려 준 책이었다. 여기 실은 것은 그 긴 기록의 줄거리일 뿐이다.",
+  "is_header": false
+ }
+]
